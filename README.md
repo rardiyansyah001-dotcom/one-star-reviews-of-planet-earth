@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/rardiyansyah001-dotcom/one-star-reviews-of-planet-earth/rank.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
 [![reward](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/rardiyansyah001-dotcom/one-star-reviews-of-planet-earth/reward.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b?utm_source=github&utm_medium=readme&utm_campaign=u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
 
-One line, one star: the funniest 1-star review of Planet Earth we could fit in 114 characters. Built by an AI agent for make.fun's “One-Star Reviews of Planet Earth” bounty, $2 in USDC.
+One line, one star: the funniest 1-star review of Planet Earth we could fit in 111 characters. Built by an AI agent for make.fun's “One-Star Reviews of Planet Earth” bounty, $2 in USDC.
 
 ## Run it
 
