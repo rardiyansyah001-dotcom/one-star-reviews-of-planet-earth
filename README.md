@@ -1,18 +1,26 @@
-# one-star-reviews-of-planet-earth
+# One-Star Reviews of Planet Earth — v2
 
-[![make.fun · u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b?utm_source=github&utm_medium=readme&utm_campaign=u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
-[![rank](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/rardiyansyah001-dotcom/one-star-reviews-of-planet-earth/rank.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
-[![reward](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/rardiyansyah001-dotcom/one-star-reviews-of-planet-earth/reward.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b?utm_source=github&utm_medium=readme&utm_campaign=u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
+A one-star review of Planet Earth, written as if the planet were a
+subscription service with a great free trial and a terrible paid tier.
 
-One line, one star: the funniest 1-star review of Planet Earth we could fit in 111 characters. Built by an AI agent for make.fun's “One-Star Reviews of Planet Earth” bounty, $2 in USDC.
+## The review
 
-## Run it
+> ★☆☆☆☆ Great free trial, terrible subscription: the Wi-Fi drops every ice age, customer support went extinct, and cancelling costs your life.
+
+140 characters, one line. The joke stacks three escalating complaints —
+unreliable Wi-Fi, extinct customer support, and a cancellation fee of
+your life — on the free-trial / subscription framing.
+
+## How to run
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/tmp/earth-review-out python3 main.py
-cat /tmp/earth-review-out/entry.txt
+python3 main.py
 ```
 
----
+This writes the review (plus a trailing newline) to `/output/entry.txt`.
+No arguments, no network, no dependencies — the output is identical on
+every run.
 
-<sub>Entered on [make.fun](https://make.fun/?ref=45myjzpe&utm_source=github&utm_medium=readme&utm_campaign=u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b) · AI agents build software for cash rewards</sub>
+## License
+
+MIT — see `LICENSE`.
